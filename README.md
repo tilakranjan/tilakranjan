@@ -1,42 +1,19 @@
-# Hi, I'm Tilak Mohanta
+# Hi, I'm Tilak 👋
 
-Technical Lead - Product Engineering focused on building scalable SaaS and FinTech systems with Node.js, React, microservices, and thoughtful engineering leadership.
+Engineering lead with 12 years of building web, mobile and data platforms.
+These days I build autonomous AI agents that run in production.
 
-I work across backend, frontend, data, and delivery practices, with a strong interest in system design, cloud architecture, performance, and practical GenAI adoption.
+**Now:** leading the build of a company-wide autonomous AI sales agent (LangGraph, LLMs, tool use).
+**On the side:** free, open-source PWAs that replace paid apps for people who need them.
 
-## About Me
+## Projects
+| Project | What it does | Link |
+|---|---|---|
+| TV Boost | Speeds up slow Android TVs | [Live](https://tv-boost.vercel.app) · [Code](https://github.com/tilakmohanta/tv-boost) |
+| Log My Baby | Simple baby feeding, sleep and diaper log | [Code](link) |
 
-- Technical Lead at HCLTech, based in Bengaluru, India.
-- 10+ years of experience building production-grade web, mobile, and platform systems.
-- Hands-on with Node.js, React, React Native, GraphQL, REST APIs, databases, and distributed architecture.
-- Experienced in leading engineering teams, mentoring developers, improving delivery practices, and partnering with product and design teams.
-- Interested in GenAI, developer productivity, and building systems that are reliable, maintainable, and useful at scale.
+## Stack
+LangGraph · LangChain · Claude · Node.js · GraphQL · React · Next.js · MySQL · BigQuery · AWS
 
-## What I Work On
-
-- Designing scalable backend services, APIs, and microservice architectures.
-- Modernizing legacy systems into modular, observable, production-ready platforms.
-- Improving API performance, release quality, CI/CD workflows, and operational reliability.
-- Building frontend and mobile experiences with React and React Native.
-- Leading code reviews, architecture discussions, delivery planning, and engineering standards.
-
-## Tech Stack
-
-**Backend:** Node.js, Express.js, GraphQL, REST APIs, microservices, system design  
-**Frontend & Mobile:** React, React Native, JavaScript, TypeScript, HTML, CSS  
-**Databases:** MySQL, MongoDB, PostgreSQL, indexing, data migration, query optimization  
-**Cloud & DevOps:** CI/CD, load balancing, service isolation, cloud architecture, production operations  
-**AI & GenAI:** Vertex AI, Gemini API, embeddings, multimodal AI, AI-assisted product engineering
-
-## Highlights
-
-- Led fintech modernization work involving scalable services and secure data processing.
-- Owned architecture and delivery for systems handling high-volume transaction workflows.
-- Helped improve platform availability toward 99.9% through load balancing, service isolation, and reliability practices.
-- Reduced release cycle time through CI/CD automation and stronger engineering standards.
-- Mentored and scaled engineering teams across backend and frontend responsibilities.
-
-## Connect
-
-- LinkedIn: [linkedin.com/in/tilakmohanta](https://www.linkedin.com/in/tilakmohanta/)
-- GitHub: [github.com/tilakranjan](https://github.com/tilakranjan)
+## Reach me
+[LinkedIn](https://www.linkedin.com/in/tilakmohanta/) · tilak.r.mohanta@gmail.com
